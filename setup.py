@@ -13,9 +13,9 @@ with open("README.md") as history_file:
 requirements = [
     "django>=6.0",
     "djangorestframework",
-    "openai-agents>=0.1.0",
+    "django-environ",
     "jsonschema>=4.0",
-    "pydantic>=2.0",
+    "requests",
 ]
 
 test_requirements = []
@@ -23,28 +23,25 @@ test_requirements = []
 setup(
     author="Open Healthcare Network",
     author_email="info@ohc.network",
-    python_requires=">=3.6",
+    python_requires=">=3.12",
     classifiers=[
         "Development Status :: 2 - Pre-Alpha",
         "Intended Audience :: Developers",
         "License :: OSI Approved :: MIT License",
         "Natural Language :: English",
         "Programming Language :: Python :: 3",
-        "Programming Language :: Python :: 3.6",
-        "Programming Language :: Python :: 3.7",
-        "Programming Language :: Python :: 3.8",
     ],
-    description="Nothing Much",
+    description="Answers the CARE AI widgets' questions about an encounter, through Medispeak",
     install_requires=requirements,
     license="MIT license",
     long_description=readme + "\n\n" + history,
     include_package_data=True,
-    keywords="care_ai",
-    name="care_ai",
-    packages=find_packages(include=["care_ai", "care_ai.*"]),
+    keywords="care_ai_widgets",
+    name="care_ai_widgets",
+    packages=find_packages(include=["care_ai_widgets", "care_ai_widgets.*"]),
     test_suite="tests",
     tests_require=test_requirements,
     url="https://github.com/ohcnetwork/care_ai_be",
-    version="0.0.1a",
+    version="0.1.0",
     zip_safe=False,
 )
